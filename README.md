@@ -147,5 +147,5 @@ pnpm run e2e
 
 ## 许可
 
-本项目以 MIT 许可发布，详见 [LICENSE](LICENSE)。
+本仓库由本项目权利人有权授权的原创内容采用 [MITNC-1.0](LICENSE)。第三方内容及带有独立许可声明的文件保留各自原有许可。已按 [MIT 许可](https://github.com/lixuelongbinhe-afk/novel-agent-studio/blob/14beb8bcfe7ea782975021e3ea10fce9b796b64b/LICENSE) 发布的版本继续适用其原许可。
 发布包未经过商业代码签名，请使用 `SHA256SUMS.txt` 校验来源。
